@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:10:26+00:00",
+ "generated_at": "2026-11-28T22:44:28+00:00",
  "today": "2026-11-28",
  "games": [
   {
@@ -8,10 +8,10 @@
    "home": "WAS",
    "away": "ORL",
    "start_utc": "2026-11-28T22:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 25,
+   "as_": 39,
    "locked": false,
    "picks": 0
   },
