@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:40:26+00:00",
+ "generated_at": "2026-11-29T01:30:13+00:00",
  "today": "2026-11-28",
  "games": [
   {
@@ -23,8 +23,8 @@
    "start_utc": "2026-11-28T23:00Z",
    "state": "in",
    "completed": false,
-   "hs": 76,
-   "as_": 89,
+   "hs": 112,
+   "as_": 118,
    "locked": false,
    "picks": 0
   },
@@ -34,10 +34,10 @@
    "home": "CHI",
    "away": "IND",
    "start_utc": "2026-11-29T01:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 18,
+   "as_": 28,
    "locked": false,
    "picks": 0
   },
@@ -47,10 +47,10 @@
    "home": "MIL",
    "away": "OKC",
    "start_utc": "2026-11-29T01:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 17,
+   "as_": 20,
    "locked": false,
    "picks": 0
   },
