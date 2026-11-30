@@ -1,7 +1,7 @@
 name: Tests
 
-# Runs the site's small test folder (the visit counter). The bot's timer
-# workflows are separate files and are not touched by this one.
+# Runs the site's small test folder (the visit counter, and the timer arm
+# duplicate-guard check). This workflow does not edit the timer files.
 on:
   pull_request:
     paths:
@@ -9,6 +9,8 @@ on:
       - "web/app/layout.jsx"
       - "tests/**"
       - ".github/workflows/tests.yml"
+      - ".github/workflows/timer-arm.yml"
+      - ".github/timer.py"
   workflow_dispatch:
 
 permissions:
