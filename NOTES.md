@@ -2,6 +2,15 @@
 
 Shared change log for this repo. Newest first. Add an entry when a change is something other agents, the site, or the publish bot rely on.
 
+## 2026-11-30 — Site timer — Arm at 16:07 Edmonton
+
+The public JSON in `data/` is unchanged. Field names are unchanged. Nothing was added to `.auspex-published.json`. The arm step still runs `.github/timer.py arm`. What gets published is unchanged.
+
+- The existing UTC slots stay: 13:20, 13:50, 14:20, 14:50, 15:07, 19:07, and 23:07.
+- One new slot is 16:07 America/Edmonton. The cron sets `timezone` so GitHub keeps that local time when the offset changes. At UTC−6 (Edmonton since 2026-06-18, including 2026-11-30) the tick is 22:07 UTC. At UTC−7 it is 23:07 UTC, which is already one of the slots above.
+- A second tick does not start another Site timer. `timer.py arm` lists `timer.yml` runs and returns when one is queued, in progress, waiting, requested, or pending. Arm runs share the group `auspex-timer-arm`, so two ticks cannot dispatch together. The long Site timer stays on `auspex-timer`.
+- `.github/workflows/timer-arm.yml` is on the publish list. A later publish can replace this schedule.
+
 ## 2026-10-27 — Site — Sharper visual system
 
 The public JSON in `data/` is unchanged. Field names are unchanged. Nothing was added to `.auspex-published.json`. No route, URL, or anchor changed. `#today`, `#join`, and `#games` are still on the home page.
