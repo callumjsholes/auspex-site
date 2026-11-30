@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T14:15:16+00:00",
+ "generated_at": "2026-11-30T16:00:16+00:00",
  "games": [
   {
    "game_id": 2026020430,
@@ -29,7 +29,7 @@
    "away_score": null,
    "home_goalie": "Joonas Korpisalo",
    "away_goalie": "Pyotr Kochetkov",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Likely",
    "away_goalie_status": "Unconfirmed"
   },
   {
@@ -59,7 +59,7 @@
    "away_score": null,
    "home_goalie": "Anthony Stolarz",
    "away_goalie": "Joseph Woll",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Likely",
    "away_goalie_status": "Unconfirmed"
   },
   {
@@ -74,7 +74,7 @@
    "away_score": null,
    "home_goalie": "Stuart Skinner",
    "away_goalie": "Drew Commesso",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Likely",
    "away_goalie_status": "Unconfirmed"
   },
   {
