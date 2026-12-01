@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-01T14:15:14+00:00",
+ "generated_at": "2026-12-01T22:00:16+00:00",
  "games": [
   {
    "game_id": 2026020436,
@@ -13,9 +13,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Daniil Tarasov",
-   "away_goalie": "Dustin Wolf",
+   "away_goalie": "Devin Cooley",
    "home_goalie_status": "Confirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020437,
@@ -29,8 +29,8 @@
    "away_score": null,
    "home_goalie": "Connor Hellebuyck",
    "away_goalie": "Yaroslav Askarov",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Likely",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020438,
@@ -44,7 +44,7 @@
    "away_score": null,
    "home_goalie": "Ilya Sorokin",
    "away_goalie": "Jacob Markstrom",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Unconfirmed"
   },
   {
@@ -58,9 +58,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Logan Thompson",
-   "away_goalie": "Leevi Merilinen",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie": "Kevin Lankinen",
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020440,
@@ -74,8 +74,8 @@
    "away_score": null,
    "home_goalie": "Jeremy Swayman",
    "away_goalie": "Mackenzie Blackwood",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020441,
@@ -104,8 +104,8 @@
    "away_score": null,
    "home_goalie": "Joey Daccord",
    "away_goalie": "Jake Oettinger",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Likely",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020443,
@@ -117,10 +117,10 @@
    "state": "FUT",
    "home_score": null,
    "away_score": null,
-   "home_goalie": "Lukas Dostal",
+   "home_goalie": "Laurent Brossoit",
    "away_goalie": "Jesper Wallstedt",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020444,
@@ -133,9 +133,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Darcy Kuemper",
-   "away_goalie": "Adin Hill",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie": "Carter Hart",
+   "home_goalie_status": "Likely",
+   "away_goalie_status": "Confirmed"
   }
  ]
 }
