@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-02T14:15:15+00:00",
+ "generated_at": "2026-12-02T22:30:24+00:00",
  "games": [
   {
    "game_id": 2026020445,
@@ -14,8 +14,8 @@
    "away_score": null,
    "home_goalie": "Jacob Fowler",
    "away_goalie": "Andrei Vasilevskiy",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Projected",
+   "away_goalie_status": "Projected"
   },
   {
    "game_id": 2026020446,
@@ -29,8 +29,8 @@
    "away_score": null,
    "home_goalie": "Joel Hofer",
    "away_goalie": "Arturs Silovs",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Projected",
+   "away_goalie_status": "Projected"
   },
   {
    "game_id": 2026020447,
@@ -43,9 +43,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Karel Vejmelka",
-   "away_goalie": "Nico Daws",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie": "Stuart Skinner",
+   "home_goalie_status": "Projected",
+   "away_goalie_status": "Projected"
   }
  ]
 }
