@@ -1,24 +1,12 @@
 {
- "generated_at": "2026-12-02T03:11:14+00:00",
+ "generated_at": "2026-12-02T03:30:26+00:00",
  "keep_watching_until": "2026-12-02T04:00:00+00:00",
  "events": [
   {
-   "at": "2026-12-02T03:11:14+00:00",
+   "at": "2026-12-02T03:30:26+00:00",
    "key": "nba:lock",
    "mode": "skip",
    "nba_mode": "lock"
-  },
-  {
-   "at": "2026-12-02T03:30:00+00:00",
-   "key": "nba:grade",
-   "mode": "skip",
-   "nba_mode": "grade"
-  },
-  {
-   "at": "2026-12-02T04:00:00+00:00",
-   "key": "nba:grade",
-   "mode": "skip",
-   "nba_mode": "grade"
   },
   {
    "at": "2026-12-02T04:30:00+00:00",
