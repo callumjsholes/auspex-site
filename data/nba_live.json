@@ -1,48 +1,35 @@
 {
- "generated_at": "2026-12-04T04:00:14+00:00",
- "today": "2026-12-03",
+ "generated_at": "2026-12-04T06:30:15+00:00",
+ "today": "2026-12-04",
  "games": [
   {
-   "game_id": "401910086",
-   "game": "WAS@MIA",
-   "home": "MIA",
-   "away": "WAS",
-   "start_utc": "2026-12-04T00:30Z",
-   "state": "post",
-   "completed": true,
-   "hs": 125,
-   "as_": 121,
-   "locked": false,
-   "picks": 0
-  },
-  {
-   "game_id": "401910087",
-   "game": "CLE@CHI",
-   "home": "CHI",
-   "away": "CLE",
-   "start_utc": "2026-12-04T01:00Z",
-   "state": "post",
-   "completed": true,
-   "hs": 104,
-   "as_": 116,
-   "locked": false,
-   "picks": 0
-  },
-  {
-   "game_id": "401910089",
-   "game": "UTA@POR",
-   "home": "POR",
-   "away": "UTA",
-   "start_utc": "2026-12-04T03:00Z",
-   "state": "in",
+   "game_id": "401909450",
+   "game": "PHI@ATL",
+   "home": "ATL",
+   "away": "PHI",
+   "start_utc": "2026-12-05T00:00Z",
+   "state": "pre",
    "completed": false,
-   "hs": 37,
-   "as_": 45,
+   "hs": 0,
+   "as_": 0,
+   "locked": false,
+   "picks": 0
+  },
+  {
+   "game_id": "401909451",
+   "game": "SAS@DAL",
+   "home": "DAL",
+   "away": "SAS",
+   "start_utc": "2026-12-05T02:30Z",
+   "state": "pre",
+   "completed": false,
+   "hs": 0,
+   "as_": 0,
    "locked": false,
    "picks": 0
   }
  ],
- "next_date": "2026-12-04",
+ "next_date": "2026-12-05",
  "picks": [
   {
    "id": "401910039-5105623-reb",
