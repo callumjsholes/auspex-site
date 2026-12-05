@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T14:15:13+00:00",
+ "generated_at": "2026-12-05T16:00:16+00:00",
  "games": [
   {
    "game_id": 2026020464,
@@ -28,9 +28,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Jacob Fowler",
-   "away_goalie": "Jacob Markstrom",
+   "away_goalie": "Akira Schmid",
    "home_goalie_status": "Confirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020466,
@@ -119,7 +119,7 @@
    "away_score": null,
    "home_goalie": "Brandon Bussi",
    "away_goalie": "Anthony Stolarz",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Likely",
    "away_goalie_status": "Unconfirmed"
   },
   {
