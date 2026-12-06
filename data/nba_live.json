@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:10:28+00:00",
+ "generated_at": "2026-12-06T23:16:39+00:00",
  "today": "2026-12-06",
  "games": [
   {
@@ -34,10 +34,10 @@
    "home": "CLE",
    "away": "ORL",
    "start_utc": "2026-12-06T23:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 13,
+   "as_": 6,
    "locked": false,
    "picks": 0
   },
@@ -47,10 +47,10 @@
    "home": "NYK",
    "away": "WAS",
    "start_utc": "2026-12-06T23:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 7,
+   "as_": 4,
    "locked": false,
    "picks": 0
   },
