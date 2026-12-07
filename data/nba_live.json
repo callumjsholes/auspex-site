@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T02:30:13+00:00",
+ "generated_at": "2026-12-07T03:30:12+00:00",
  "today": "2026-12-06",
  "games": [
   {
@@ -60,10 +60,10 @@
    "home": "MIN",
    "away": "LAC",
    "start_utc": "2026-12-07T00:00Z",
-   "state": "in",
-   "completed": false,
-   "hs": 101,
-   "as_": 102,
+   "state": "post",
+   "completed": true,
+   "hs": 105,
+   "as_": 104,
    "locked": false,
    "picks": 0
   },
@@ -88,8 +88,8 @@
    "start_utc": "2026-12-07T02:00Z",
    "state": "in",
    "completed": false,
-   "hs": 24,
-   "as_": 19,
+   "hs": 72,
+   "as_": 56,
    "locked": false,
    "picks": 0
   }
