@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:30:11+00:00",
+ "generated_at": "2026-12-08T04:30:20+00:00",
  "today": "2026-12-07",
  "games": [
   {
@@ -47,10 +47,10 @@
    "home": "NOP",
    "away": "GSW",
    "start_utc": "2026-12-08T01:00Z",
-   "state": "in",
-   "completed": false,
-   "hs": 114,
-   "as_": 110,
+   "state": "post",
+   "completed": true,
+   "hs": 119,
+   "as_": 120,
    "locked": false,
    "picks": 0
   }
