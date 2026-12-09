@@ -1,34 +1,7 @@
 {
- "generated_at": "2026-12-09T03:30:17+00:00",
- "today": "2026-12-08",
- "games": [
-  {
-   "game_id": "401937079",
-   "game": "BOS@ATL",
-   "home": "ATL",
-   "away": "BOS",
-   "start_utc": "2026-12-09T00:00Z",
-   "state": "post",
-   "completed": true,
-   "hs": 97,
-   "as_": 111,
-   "locked": false,
-   "picks": 0
-  },
-  {
-   "game_id": "401937080",
-   "game": "SAS@MEM",
-   "home": "MEM",
-   "away": "SAS",
-   "start_utc": "2026-12-09T02:30Z",
-   "state": "in",
-   "completed": false,
-   "hs": 19,
-   "as_": 28,
-   "locked": false,
-   "picks": 0
-  }
- ],
+ "generated_at": "2026-12-09T06:00:14+00:00",
+ "today": "2026-12-09",
+ "games": [],
  "next_date": "2026-12-10",
  "picks": [
   {
