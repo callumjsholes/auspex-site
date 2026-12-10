@@ -1,13 +1,7 @@
 {
- "generated_at": "2026-12-10T15:15:46+00:00",
+ "generated_at": "2026-12-10T22:00:49+00:00",
  "keep_watching_until": "2026-12-11T03:30:00+00:00",
  "events": [
-  {
-   "at": "2026-12-10T22:00:00+00:00",
-   "key": "pregame",
-   "mode": "pregame",
-   "nba_mode": "skip"
-  },
   {
    "at": "2026-12-10T23:10:00+00:00",
    "key": "nba:lock",
