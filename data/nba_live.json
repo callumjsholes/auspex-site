@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T23:10:35+00:00",
+ "generated_at": "2026-12-13T23:30:14+00:00",
  "today": "2026-12-13",
  "games": [
   {
@@ -36,8 +36,8 @@
    "start_utc": "2026-12-13T22:00Z",
    "state": "in",
    "completed": false,
-   "hs": 64,
-   "as_": 53,
+   "hs": 76,
+   "as_": 63,
    "locked": false,
    "picks": 0
   },
@@ -47,10 +47,10 @@
    "home": "CHI",
    "away": "HOU",
    "start_utc": "2026-12-13T23:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 18,
+   "as_": 24,
    "locked": false,
    "picks": 0
   },
