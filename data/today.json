@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13T14:15:18+00:00",
+ "generated_at": "2026-12-13T16:00:18+00:00",
  "games": [
   {
    "game_id": 2026020527,
@@ -13,9 +13,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Pyotr Kochetkov",
-   "away_goalie": "Michael DiPietro",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie": "Jeremy Swayman",
+   "home_goalie_status": "Projected",
+   "away_goalie_status": "Projected"
   },
   {
    "game_id": 2026020528,
@@ -28,9 +28,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Dylan Garand",
-   "away_goalie": "Jet Greaves",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie": "Cam Talbot",
+   "home_goalie_status": "Projected",
+   "away_goalie_status": "Projected"
   },
   {
    "game_id": 2026020529,
@@ -44,8 +44,8 @@
    "away_score": null,
    "home_goalie": "Sergei Bobrovsky",
    "away_goalie": "Lukas Dostal",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Projected",
+   "away_goalie_status": "Projected"
   },
   {
    "game_id": 2026020530,
@@ -57,10 +57,10 @@
    "state": "FUT",
    "home_score": null,
    "away_score": null,
-   "home_goalie": "Jordan Binnington",
-   "away_goalie": "Dennis Hildeby",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie": "Joel Hofer",
+   "away_goalie": "Andrei Vasilevskiy",
+   "home_goalie_status": "Projected",
+   "away_goalie_status": "Projected"
   }
  ]
 }
