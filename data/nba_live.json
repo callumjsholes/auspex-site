@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T01:10:25+00:00",
+ "generated_at": "2026-12-13T01:30:14+00:00",
  "today": "2026-12-12",
  "games": [
   {
@@ -24,7 +24,7 @@
    "state": "in",
    "completed": false,
    "hs": 58,
-   "as_": 43,
+   "as_": 48,
    "locked": false,
    "picks": 0
   },
@@ -36,8 +36,8 @@
    "start_utc": "2026-12-13T00:30Z",
    "state": "in",
    "completed": false,
-   "hs": 25,
-   "as_": 40,
+   "hs": 41,
+   "as_": 50,
    "locked": false,
    "picks": 0
   },
@@ -47,10 +47,10 @@
    "home": "CLE",
    "away": "GSW",
    "start_utc": "2026-12-13T01:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 17,
+   "as_": 15,
    "locked": false,
    "picks": 0
   },
