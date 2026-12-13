@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:40:26+00:00",
+ "generated_at": "2026-12-13T01:10:25+00:00",
  "today": "2026-12-12",
  "games": [
   {
@@ -23,8 +23,8 @@
    "start_utc": "2026-12-13T00:00Z",
    "state": "in",
    "completed": false,
-   "hs": 33,
-   "as_": 19,
+   "hs": 58,
+   "as_": 43,
    "locked": false,
    "picks": 0
   },
@@ -34,10 +34,10 @@
    "home": "PHI",
    "away": "ORL",
    "start_utc": "2026-12-13T00:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 25,
+   "as_": 40,
    "locked": false,
    "picks": 0
   },
