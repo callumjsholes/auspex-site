@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:10:21+00:00",
+ "generated_at": "2026-12-13T22:53:44+00:00",
  "today": "2026-12-13",
  "games": [
   {
@@ -8,10 +8,10 @@
    "home": "BKN",
    "away": "BOS",
    "start_utc": "2026-12-13T20:00Z",
-   "state": "in",
-   "completed": false,
-   "hs": 84,
-   "as_": 99,
+   "state": "post",
+   "completed": true,
+   "hs": 105,
+   "as_": 115,
    "locked": false,
    "picks": 0
   },
@@ -23,8 +23,8 @@
    "start_utc": "2026-12-13T20:30Z",
    "state": "in",
    "completed": false,
-   "hs": 75,
-   "as_": 73,
+   "hs": 106,
+   "as_": 103,
    "locked": false,
    "picks": 0
   },
@@ -34,10 +34,10 @@
    "home": "IND",
    "away": "DET",
    "start_utc": "2026-12-13T22:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 48,
+   "as_": 40,
    "locked": false,
    "picks": 0
   },
