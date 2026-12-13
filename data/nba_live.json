@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T22:57:44+00:00",
+ "generated_at": "2026-12-13T23:10:35+00:00",
  "today": "2026-12-13",
  "games": [
   {
@@ -21,10 +21,10 @@
    "home": "OKC",
    "away": "TOR",
    "start_utc": "2026-12-13T20:30Z",
-   "state": "in",
-   "completed": false,
-   "hs": 109,
-   "as_": 104,
+   "state": "post",
+   "completed": true,
+   "hs": 116,
+   "as_": 110,
    "locked": false,
    "picks": 0
   },
@@ -36,8 +36,8 @@
    "start_utc": "2026-12-13T22:00Z",
    "state": "in",
    "completed": false,
-   "hs": 56,
-   "as_": 45,
+   "hs": 64,
+   "as_": 53,
    "locked": false,
    "picks": 0
   },
