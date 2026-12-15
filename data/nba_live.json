@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T00:40:22+00:00",
+ "generated_at": "2026-12-15T01:10:29+00:00",
  "today": "2026-12-14",
  "games": [
   {
@@ -10,8 +10,8 @@
    "start_utc": "2026-12-15T00:00Z",
    "state": "in",
    "completed": false,
-   "hs": 23,
-   "as_": 28,
+   "hs": 53,
+   "as_": 49,
    "locked": false,
    "picks": 0
   },
@@ -23,8 +23,8 @@
    "start_utc": "2026-12-15T00:00Z",
    "state": "in",
    "completed": false,
-   "hs": 26,
-   "as_": 20,
+   "hs": 45,
+   "as_": 43,
    "locked": false,
    "picks": 0
   },
@@ -36,8 +36,8 @@
    "start_utc": "2026-12-15T00:00Z",
    "state": "in",
    "completed": false,
-   "hs": 36,
-   "as_": 31,
+   "hs": 68,
+   "as_": 52,
    "locked": false,
    "picks": 0
   },
@@ -47,10 +47,10 @@
    "home": "BOS",
    "away": "WAS",
    "start_utc": "2026-12-15T00:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 34,
+   "as_": 18,
    "locked": false,
    "picks": 0
   },
