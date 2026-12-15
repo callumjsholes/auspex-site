@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T14:15:18+00:00",
+ "generated_at": "2026-12-15T22:00:16+00:00",
  "games": [
   {
    "game_id": 2026020536,
@@ -14,7 +14,7 @@
    "away_score": null,
    "home_goalie": "Jeremy Swayman",
    "away_goalie": "Jacob Markstrom",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Confirmed"
   },
   {
@@ -29,8 +29,8 @@
    "away_score": null,
    "home_goalie": "Ukko-Pekka Luukkonen",
    "away_goalie": "Dustin Wolf",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Likely",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020538,
@@ -44,8 +44,8 @@
    "away_score": null,
    "home_goalie": "Michal Postava",
    "away_goalie": "Darcy Kuemper",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Likely"
   },
   {
    "game_id": 2026020539,
@@ -59,8 +59,8 @@
    "away_score": null,
    "home_goalie": "Connor Hellebuyck",
    "away_goalie": "Joonas Korpisalo",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Likely",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020540,
@@ -74,7 +74,7 @@
    "away_score": null,
    "home_goalie": "Arturs Silovs",
    "away_goalie": "Andrei Vasilevskiy",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Unconfirmed"
   },
   {
@@ -87,10 +87,10 @@
    "state": "FUT",
    "home_score": null,
    "away_score": null,
-   "home_goalie": "Cam Talbot",
-   "away_goalie": "Brandon Bussi",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie": "Jet Greaves",
+   "away_goalie": "Pyotr Kochetkov",
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Likely"
   },
   {
    "game_id": 2026020542,
@@ -104,8 +104,8 @@
    "away_score": null,
    "home_goalie": "Joel Hofer",
    "away_goalie": "Stuart Skinner",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Likely"
   },
   {
    "game_id": 2026020543,
@@ -119,8 +119,8 @@
    "away_score": null,
    "home_goalie": "Juuse Saros",
    "away_goalie": "Philipp Grubauer",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Likely"
   },
   {
    "game_id": 2026020544,
@@ -135,7 +135,7 @@
    "home_goalie": "Jesper Wallstedt",
    "away_goalie": "Anthony Stolarz",
    "home_goalie_status": "Confirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020545,
@@ -150,7 +150,7 @@
    "home_goalie": "Sebastian Cossa",
    "away_goalie": "Ilya Sorokin",
    "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020546,
@@ -164,8 +164,8 @@
    "away_score": null,
    "home_goalie": "Jake Oettinger",
    "away_goalie": "Logan Thompson",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "home_goalie_status": "Confirmed",
+   "away_goalie_status": "Confirmed"
   }
  ]
 }
