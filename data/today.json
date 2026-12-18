@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T14:15:19+00:00",
+ "generated_at": "2026-12-18T16:00:22+00:00",
  "games": [
   {
    "game_id": 2026020559,
@@ -14,7 +14,7 @@
    "away_score": null,
    "home_goalie": "Colten Ellis",
    "away_goalie": "Jakub Dobes",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Likely",
    "away_goalie_status": "Unconfirmed"
   },
   {
@@ -29,7 +29,7 @@
    "away_score": null,
    "home_goalie": "Linus Ullmark",
    "away_goalie": "Drew Commesso",
-   "home_goalie_status": "Likely",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Likely"
   },
   {
@@ -59,7 +59,7 @@
    "away_score": null,
    "home_goalie": "Joseph Woll",
    "away_goalie": "Daniil Tarasov",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Unconfirmed"
   },
   {
