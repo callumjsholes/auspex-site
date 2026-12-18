@@ -1,13 +1,7 @@
 {
- "generated_at": "2026-12-18T14:15:47+00:00",
+ "generated_at": "2026-12-18T15:15:39+00:00",
  "keep_watching_until": "2026-12-19T03:00:00+00:00",
  "events": [
-  {
-   "at": "2026-12-18T15:15:00+00:00",
-   "key": "nba:morning",
-   "mode": "skip",
-   "nba_mode": "morning"
-  },
   {
    "at": "2026-12-18T16:00:00+00:00",
    "key": "pregame",
@@ -63,6 +57,12 @@
    "nba_mode": "morning"
   },
   {
+   "at": "2026-12-20T15:15:00+00:00",
+   "key": "nba:morning",
+   "mode": "skip",
+   "nba_mode": "morning"
+  },
+  {
    "at": "2026-12-21T14:15:00+00:00",
    "key": "morning",
    "mode": "morning",
@@ -87,7 +87,8 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "auspex_timer": "public"
 }
