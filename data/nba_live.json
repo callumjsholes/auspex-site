@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:10:32+00:00",
+ "generated_at": "2026-12-20T20:33:38+00:00",
  "today": "2026-12-20",
  "games": [
   {
@@ -8,10 +8,10 @@
    "home": "BKN",
    "away": "WAS",
    "start_utc": "2026-12-20T20:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 19,
+   "as_": 23,
    "locked": false,
    "picks": 0
   },
