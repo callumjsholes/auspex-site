@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:33:38+00:00",
+ "generated_at": "2026-12-20T22:10:34+00:00",
  "today": "2026-12-20",
  "games": [
   {
@@ -10,8 +10,8 @@
    "start_utc": "2026-12-20T20:00Z",
    "state": "in",
    "completed": false,
-   "hs": 19,
-   "as_": 23,
+   "hs": 89,
+   "as_": 84,
    "locked": false,
    "picks": 0
   },
@@ -21,10 +21,10 @@
    "home": "TOR",
    "away": "HOU",
    "start_utc": "2026-12-20T20:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 66,
+   "as_": 74,
    "locked": false,
    "picks": 0
   },
@@ -34,10 +34,10 @@
    "home": "MEM",
    "away": "PHX",
    "start_utc": "2026-12-20T21:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 49,
+   "as_": 48,
    "locked": false,
    "picks": 0
   },
