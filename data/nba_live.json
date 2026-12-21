@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:21:54+00:00",
+ "generated_at": "2026-12-21T00:58:54+00:00",
  "today": "2026-12-20",
  "games": [
   {
@@ -49,8 +49,8 @@
    "start_utc": "2026-12-20T23:00Z",
    "state": "in",
    "completed": false,
-   "hs": 65,
-   "as_": 62,
+   "hs": 91,
+   "as_": 92,
    "locked": false,
    "picks": 0
   },
@@ -62,8 +62,8 @@
    "start_utc": "2026-12-20T23:00Z",
    "state": "in",
    "completed": false,
-   "hs": 66,
-   "as_": 57,
+   "hs": 101,
+   "as_": 88,
    "locked": false,
    "picks": 0
   },
@@ -75,8 +75,8 @@
    "start_utc": "2026-12-21T00:00Z",
    "state": "in",
    "completed": false,
-   "hs": 5,
-   "as_": 17,
+   "hs": 45,
+   "as_": 49,
    "locked": false,
    "picks": 0
   },
@@ -88,8 +88,8 @@
    "start_utc": "2026-12-21T00:00Z",
    "state": "in",
    "completed": false,
-   "hs": 13,
-   "as_": 15,
+   "hs": 34,
+   "as_": 48,
    "locked": false,
    "picks": 0
   },
