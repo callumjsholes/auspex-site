@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:10:28+00:00",
+ "generated_at": "2026-12-23T00:49:51+00:00",
  "today": "2026-12-22",
  "games": [
   {
@@ -8,10 +8,10 @@
    "home": "WAS",
    "away": "TOR",
    "start_utc": "2026-12-23T00:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 29,
+   "as_": 27,
    "locked": false,
    "picks": 0
   },
