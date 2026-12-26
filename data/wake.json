@@ -1,13 +1,7 @@
 {
- "generated_at": "2026-12-26T07:00:48+00:00",
- "keep_watching_until": "2026-12-27T03:00:00+00:00",
+ "generated_at": "2026-12-26T14:15:57+00:00",
+ "keep_watching_until": "2026-12-27T03:30:00+00:00",
  "events": [
-  {
-   "at": "2026-12-26T14:15:00+00:00",
-   "key": "morning",
-   "mode": "morning",
-   "nba_mode": "skip"
-  },
   {
    "at": "2026-12-26T15:15:00+00:00",
    "key": "nba:morning",
@@ -81,6 +75,12 @@
    "nba_mode": "grade"
   },
   {
+   "at": "2026-12-27T02:40:00+00:00",
+   "key": "nba:lock",
+   "mode": "skip",
+   "nba_mode": "lock"
+  },
+  {
    "at": "2026-12-27T03:30:00+00:00",
    "key": "nba:grade",
    "mode": "skip",
@@ -88,6 +88,12 @@
   },
   {
    "at": "2026-12-27T04:30:00+00:00",
+   "key": "nba:grade",
+   "mode": "skip",
+   "nba_mode": "grade"
+  },
+  {
+   "at": "2026-12-27T07:00:00+00:00",
    "key": "nba:grade",
    "mode": "skip",
    "nba_mode": "grade"
@@ -103,10 +109,15 @@
    "key": "nba:morning",
    "mode": "skip",
    "nba_mode": "morning"
+  },
+  {
+   "at": "2026-12-28T14:15:00+00:00",
+   "key": "morning",
+   "mode": "morning",
+   "nba_mode": "skip"
   }
  ],
  "nhl_morning_done": [
-  "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
@@ -115,7 +126,8 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "nba_morning_done": [
   "2026-12-21",
