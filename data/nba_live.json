@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:10:36+00:00",
+ "generated_at": "2026-12-26T23:10:34+00:00",
  "today": "2026-12-26",
  "games": [
   {
@@ -21,10 +21,10 @@
    "home": "ATL",
    "away": "CHA",
    "start_utc": "2026-12-26T20:30Z",
-   "state": "in",
-   "completed": false,
-   "hs": 87,
-   "as_": 85,
+   "state": "post",
+   "completed": true,
+   "hs": 107,
+   "as_": 111,
    "locked": false,
    "picks": 0
   },
@@ -34,10 +34,10 @@
    "home": "UTA",
    "away": "IND",
    "start_utc": "2026-12-26T22:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 49,
+   "as_": 61,
    "locked": false,
    "picks": 0
   },
