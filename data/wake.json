@@ -1,19 +1,7 @@
 {
- "generated_at": "2026-12-27T02:41:05+00:00",
- "keep_watching_until": "2026-12-27T20:30:00+00:00",
+ "generated_at": "2026-12-27T04:30:37+00:00",
+ "keep_watching_until": "2026-12-28T00:00:00+00:00",
  "events": [
-  {
-   "at": "2026-12-27T02:41:05+00:00",
-   "key": "nba:lock",
-   "mode": "skip",
-   "nba_mode": "lock"
-  },
-  {
-   "at": "2026-12-27T04:30:00+00:00",
-   "key": "nba:grade",
-   "mode": "skip",
-   "nba_mode": "grade"
-  },
   {
    "at": "2026-12-27T07:00:00+00:00",
    "key": "nba:grade",
@@ -39,7 +27,31 @@
    "nba_mode": "lock"
   },
   {
+   "at": "2026-12-27T22:10:00+00:00",
+   "key": "nba:lock",
+   "mode": "skip",
+   "nba_mode": "lock"
+  },
+  {
+   "at": "2026-12-27T23:10:00+00:00",
+   "key": "nba:lock",
+   "mode": "skip",
+   "nba_mode": "lock"
+  },
+  {
    "at": "2026-12-28T00:00:00+00:00",
+   "key": "nba:grade",
+   "mode": "skip",
+   "nba_mode": "grade"
+  },
+  {
+   "at": "2026-12-28T02:30:00+00:00",
+   "key": "nba:grade",
+   "mode": "skip",
+   "nba_mode": "grade"
+  },
+  {
+   "at": "2026-12-28T03:30:00+00:00",
    "key": "nba:grade",
    "mode": "skip",
    "nba_mode": "grade"
