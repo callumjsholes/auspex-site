@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:40:33+00:00",
+ "generated_at": "2026-12-27T21:41:49+00:00",
  "today": "2026-12-27",
  "games": [
   {
@@ -8,10 +8,10 @@
    "home": "HOU",
    "away": "OKC",
    "start_utc": "2026-12-27T20:30Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 60,
+   "as_": 56,
    "locked": false,
    "picks": 0
   },
