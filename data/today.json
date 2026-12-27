@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T14:15:22+00:00",
+ "generated_at": "2026-12-27T18:00:19+00:00",
  "games": [
   {
    "game_id": 2026020612,
@@ -27,10 +27,10 @@
    "state": "FUT",
    "home_score": null,
    "away_score": null,
-   "home_goalie": "Cam Talbot",
+   "home_goalie": "Jet Greaves",
    "away_goalie": "Devon Levi",
    "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020614,
@@ -60,7 +60,7 @@
    "home_goalie": "Jacob Fowler",
    "away_goalie": "Jake Oettinger",
    "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020616,
@@ -90,7 +90,7 @@
    "home_goalie": "Semyon Varlamov",
    "away_goalie": "Linus Ullmark",
    "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020618,
