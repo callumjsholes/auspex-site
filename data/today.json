@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28T14:15:20+00:00",
+ "generated_at": "2026-12-28T17:00:23+00:00",
  "games": [
   {
    "game_id": 2026020619,
@@ -13,7 +13,7 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Filip Gustavsson",
-   "away_goalie": "Adin Hill",
+   "away_goalie": "Carter Hart",
    "home_goalie_status": "Confirmed",
    "away_goalie_status": "Unconfirmed"
   },
@@ -29,7 +29,7 @@
    "away_score": null,
    "home_goalie": "Colten Ellis",
    "away_goalie": "Michal Postava",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Likely",
    "away_goalie_status": "Unconfirmed"
   },
   {
@@ -42,9 +42,9 @@
    "state": "FUT",
    "home_score": null,
    "away_score": null,
-   "home_goalie": "Jacob Markstrom",
+   "home_goalie": "Akira Schmid",
    "away_goalie": "Juuse Saros",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Unconfirmed"
   },
   {
@@ -58,9 +58,9 @@
    "home_score": null,
    "away_score": null,
    "home_goalie": "Logan Thompson",
-   "away_goalie": "Devon Levi",
-   "home_goalie_status": "Unconfirmed",
-   "away_goalie_status": "Unconfirmed"
+   "away_goalie": "Tristan Jarry",
+   "home_goalie_status": "Likely",
+   "away_goalie_status": "Confirmed"
   },
   {
    "game_id": 2026020623,
@@ -89,7 +89,7 @@
    "away_score": null,
    "home_goalie": "Stuart Skinner",
    "away_goalie": "Alex Nedeljkovic",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Unconfirmed"
   },
   {
