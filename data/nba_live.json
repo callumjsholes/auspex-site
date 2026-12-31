@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:37:46+00:00",
+ "generated_at": "2026-12-31T23:30:16+00:00",
  "today": "2026-12-31",
  "games": [
   {
@@ -62,8 +62,8 @@
    "start_utc": "2026-12-31T21:00Z",
    "state": "in",
    "completed": false,
-   "hs": 67,
-   "as_": 68,
+   "hs": 112,
+   "as_": 119,
    "locked": false,
    "picks": 0
   },
@@ -73,10 +73,10 @@
    "home": "SAC",
    "away": "BKN",
    "start_utc": "2026-12-31T23:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 24,
+   "as_": 21,
    "locked": false,
    "picks": 0
   },
