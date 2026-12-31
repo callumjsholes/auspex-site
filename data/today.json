@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T14:15:16+00:00",
+ "generated_at": "2026-12-31T17:00:15+00:00",
  "games": [
   {
    "game_id": 2026020642,
@@ -57,9 +57,9 @@
    "state": "FUT",
    "home_score": null,
    "away_score": null,
-   "home_goalie": "Jet Greaves",
+   "home_goalie": "Cam Talbot",
    "away_goalie": "Charlie Lindgren",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Confirmed"
   },
   {
@@ -117,9 +117,9 @@
    "state": "FUT",
    "home_score": null,
    "away_score": null,
-   "home_goalie": "Jake Oettinger",
+   "home_goalie": "Casey DeSmith",
    "away_goalie": "Joonas Korpisalo",
-   "home_goalie_status": "Unconfirmed",
+   "home_goalie_status": "Confirmed",
    "away_goalie_status": "Unconfirmed"
   }
  ]
