@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:10:35+00:00",
+ "generated_at": "2026-12-31T02:10:33+00:00",
  "today": "2026-12-30",
  "games": [
   {
@@ -10,8 +10,8 @@
    "start_utc": "2026-12-31T00:00Z",
    "state": "in",
    "completed": false,
-   "hs": 52,
-   "as_": 53,
+   "hs": 90,
+   "as_": 77,
    "locked": false,
    "picks": 0
   },
@@ -23,8 +23,8 @@
    "start_utc": "2026-12-31T00:30Z",
    "state": "in",
    "completed": false,
-   "hs": 36,
-   "as_": 26,
+   "hs": 71,
+   "as_": 63,
    "locked": false,
    "picks": 0
   },
@@ -34,10 +34,10 @@
    "home": "CHI",
    "away": "BOS",
    "start_utc": "2026-12-31T01:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 51,
+   "as_": 57,
    "locked": false,
    "picks": 0
   },
@@ -47,7 +47,7 @@
    "home": "PHX",
    "away": "PHI",
    "start_utc": "2026-12-31T02:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
    "hs": 0,
    "as_": 0,
