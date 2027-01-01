@@ -1,15 +1,9 @@
 {
- "generated_at": "2027-01-01T21:11:08+00:00",
- "keep_watching_until": "2027-01-02T02:30:00+00:00",
+ "generated_at": "2027-01-01T23:41:06+00:00",
+ "keep_watching_until": "2027-01-02T18:00:00+00:00",
  "events": [
   {
-   "at": "2027-01-01T21:11:08+00:00",
-   "key": "nba:lock",
-   "mode": "skip",
-   "nba_mode": "lock"
-  },
-  {
-   "at": "2027-01-01T23:40:00+00:00",
+   "at": "2027-01-01T23:41:06+00:00",
    "key": "nba:lock",
    "mode": "skip",
    "nba_mode": "lock"
@@ -73,6 +67,18 @@
    "key": "nba:morning",
    "mode": "skip",
    "nba_mode": "morning"
+  },
+  {
+   "at": "2027-01-02T17:10:00+00:00",
+   "key": "nba:lock",
+   "mode": "skip",
+   "nba_mode": "lock"
+  },
+  {
+   "at": "2027-01-02T21:30:00+00:00",
+   "key": "nba:grade",
+   "mode": "skip",
+   "nba_mode": "grade"
   },
   {
    "at": "2027-01-03T14:15:00+00:00",

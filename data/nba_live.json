@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:10:25+00:00",
+ "generated_at": "2027-01-01T23:40:25+00:00",
  "today": "2027-01-01",
  "games": [
   {
@@ -8,10 +8,10 @@
    "home": "WAS",
    "away": "SAS",
    "start_utc": "2027-01-01T22:00Z",
-   "state": "pre",
+   "state": "in",
    "completed": false,
-   "hs": 0,
-   "as_": 0,
+   "hs": 62,
+   "as_": 83,
    "locked": false,
    "picks": 0
   },
