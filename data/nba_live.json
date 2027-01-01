@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:30:16+00:00",
+ "generated_at": "2027-01-01T00:10:27+00:00",
  "today": "2026-12-31",
  "games": [
   {
@@ -60,10 +60,10 @@
    "home": "MIN",
    "away": "DEN",
    "start_utc": "2026-12-31T21:00Z",
-   "state": "in",
-   "completed": false,
-   "hs": 112,
-   "as_": 119,
+   "state": "post",
+   "completed": true,
+   "hs": 114,
+   "as_": 123,
    "locked": false,
    "picks": 0
   },
@@ -75,8 +75,8 @@
    "start_utc": "2026-12-31T23:00Z",
    "state": "in",
    "completed": false,
-   "hs": 24,
-   "as_": 21,
+   "hs": 52,
+   "as_": 66,
    "locked": false,
    "picks": 0
   },
