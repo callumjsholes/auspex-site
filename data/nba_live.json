@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:30:12+00:00",
+ "generated_at": "2027-01-01T04:30:14+00:00",
  "today": "2026-12-31",
  "games": [
   {
@@ -86,10 +86,10 @@
    "home": "NOP",
    "away": "LAL",
    "start_utc": "2027-01-01T01:00Z",
-   "state": "in",
-   "completed": false,
-   "hs": 65,
-   "as_": 78,
+   "state": "post",
+   "completed": true,
+   "hs": 111,
+   "as_": 116,
    "locked": false,
    "picks": 0
   },
@@ -99,10 +99,10 @@
    "home": "OKC",
    "away": "MIA",
    "start_utc": "2027-01-01T01:00Z",
-   "state": "in",
-   "completed": false,
-   "hs": 66,
-   "as_": 59,
+   "state": "post",
+   "completed": true,
+   "hs": 114,
+   "as_": 109,
    "locked": false,
    "picks": 0
   },
@@ -114,8 +114,8 @@
    "start_utc": "2027-01-01T02:00Z",
    "state": "in",
    "completed": false,
-   "hs": 20,
-   "as_": 21,
+   "hs": 114,
+   "as_": 95,
    "locked": false,
    "picks": 0
   }
