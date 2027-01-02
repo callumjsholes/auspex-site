@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:58:56+00:00",
+ "generated_at": "2027-01-02T00:10:26+00:00",
  "today": "2027-01-01",
  "games": [
   {
@@ -10,8 +10,8 @@
    "start_utc": "2027-01-01T22:00Z",
    "state": "in",
    "completed": false,
-   "hs": 76,
-   "as_": 103,
+   "hs": 85,
+   "as_": 113,
    "locked": false,
    "picks": 0
   },
